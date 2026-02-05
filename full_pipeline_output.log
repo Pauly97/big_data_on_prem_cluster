@@ -1,0 +1,5 @@
+===============================================
+Starting Retail Pipeline Execution
+Date: Mon, Dec 15, 2025  5:35:03 PM
+===============================================
+request returned 500 Internal Server Error for API route and version http://%2F%2F.%2Fpipe%2FdockerDesktopLinuxEngine/v1.51/containers/spark-master/json, check if the server supports the requested API version
